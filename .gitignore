@@ -1,0 +1,13 @@
+# Ignore venv and node_modules anywhere in subfolders
+**/venv/
+**/.venv/
+**/__pycache__/
+**/node_modules/
+**/dist/
+
+# Ignore local databases & uploaded user files
+**/chroma_db/
+**/*.db
+**/data/*
+!**/.gitkeep
+**/.env

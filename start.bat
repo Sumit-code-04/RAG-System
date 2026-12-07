@@ -1,0 +1,6 @@
+@echo off
+echo Starting FastAPI Backend...
+start "FastAPI Backend" cmd /k "cd backend && call venv\Scripts\activate && python -m fastapi dev main.py"
+
+echo Starting React Frontend...
+start "React Frontend" cmd /k "cd Frontend && npm run dev"

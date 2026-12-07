@@ -1,0 +1,37 @@
+/* Fix massive icons in sidebar */
+.nav-icon, .newchat-btn img {
+  height: 18px;
+  width: auto;
+  object-fit: contain;
+}
+
+.newchat-btn {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  background: #e5e7eb;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 10px;
+}
+
+/* Fix input bar alignment from your screenshot */
+.input-container {
+  position: fixed;
+  bottom: 20px;
+  left: 280px; /* Aligned with sidebar width */
+  right: 20px;
+  background: white;
+  padding: 12px;
+  border-radius: 12px;
+  display: flex;
+  gap: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  border: 1px solid #d1d5db;
+}
+
+.chat-input {
+  flex: 1;
+  border: none;
+  outline: none;
+}
